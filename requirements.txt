@@ -1,0 +1,9 @@
+torch==2.9.1
+numpy==2.4.6
+# Pretrained models and texts
+transformers==5.22.2
+accelerate==1.15.0
+huggingface_hub==1.33.0
+pyarrow==27.0.0
+# GPU energy counter
+nvidia-ml-py==13.620.70
