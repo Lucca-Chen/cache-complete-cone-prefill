@@ -1,13 +1,13 @@
 # Cache Complete Cone Prefill for Local-Attention Decoders
 
-[![arXiv](https://img.shields.io/badge/arXiv-coming_soon---?logo=arXiv&labelColor=b31b1b&color=grey)](https://arxiv.org/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.50232---?logo=arXiv&labelColor=b31b1b&color=grey)](https://arxiv.org/abs/2612.50232)
 [![ICLR 2027](https://img.shields.io/badge/ICLR-2027---?labelColor=3b5998&color=grey)](https://openreview.net/forum?id=LOpTNnUxFm)
 
 Zhaoyun Chen\*, Kehan Liu\*, Li Ao, Yiyang Liu, Xianquan Yan<br>
 National University of Singapore<br>
 \* Equal contribution
 
-Code for the [ICLR 2027 paper](https://openreview.net/forum?id=LOpTNnUxFm).
+Code for the [ICLR 2027 paper](https://arxiv.org/abs/2612.50232).
 Before a decoder generates its first token, it passes every prompt token
 through every layer. With local attention, part of this work affects neither
 the next token nor any later one. **Cache Complete Cone Prefill (C3P)** traces
@@ -174,6 +174,9 @@ tokenizers, and texts remain subject to their respective licenses.
   author={Chen, Zhaoyun and Liu, Kehan and Ao, Li and Liu, Yiyang and Yan, Xianquan},
   booktitle={International Conference on Learning Representations (ICLR)},
   year={2027},
-  url={https://openreview.net/forum?id=LOpTNnUxFm}
+  eprint={2612.50232},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2612.50232}
 }
 ```
